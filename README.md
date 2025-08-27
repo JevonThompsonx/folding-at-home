@@ -6,6 +6,14 @@
 ## if using linux
     - on debian or debian based distros, download the .deb and install with `sudo apt install ./fah*.deb`
 
+### Install required stuff
+```bash
+wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb
+sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2_amd64.deb
+sudo apt update
+sudo apt install ocl-icd-libopencl1
+```
+
 ### on other distros like arch:
 
 #### download needed files
